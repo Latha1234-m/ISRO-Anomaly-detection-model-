@@ -1,0 +1,28 @@
+# ISRO Thermal Anomaly Detection
+__pycache__/
+.venv/
+venv/
+env/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local runtime data (regenerated on deploy / first run)
+data/*.db
+models/*.joblib
+logs/*.log
+reports/*
+!reports/.gitkeep
+exports/*
+!exports/.gitkeep
+
+# Secrets / local tools
+.streamlit/secrets.toml
+.tools/
+
+# IDE
+.idea/
+.vscode/
+*.swp
